@@ -3,8 +3,9 @@
 It's bukkit library that makes bukkit coding easier!
 
 To use it in your project simply call
-`CookiersLib.getInstance()`
- 
+```
+CookiersLib.getInstance()
+```
 ***
 
 **Content**:
