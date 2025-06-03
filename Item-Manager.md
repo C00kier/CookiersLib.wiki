@@ -118,7 +118,7 @@ void setEmptyStringAsDisplayName(ItemStack itemStack)
 ```
 
 **Parameters**:
-`itemStack` — the item to modify
+* `itemStack` — the item to modify
 
 ***
 
@@ -130,8 +130,8 @@ void setLoreToItemStack(ItemStack itemStack, List<String> lore)
 ```
 
 **Parameters**:
-`itemStack` — the item to modify
-`lore` — the lines of lore
+* `itemStack` — the item to modify
+* `lore` — the lines of lore
 
 ***
 
@@ -143,5 +143,24 @@ boolean hasItemStacksSameEnchantments(ItemStack item1, ItemStack item2)
 ```
 
 **Parameters**:
-`item1` — first item
-`item2` — second item
+* `item1` — first item
+* `item2` — second item
+
+**Returns**:
+* `true` if enchantments are identical, `false` otherwise
+
+***
+
+### Are 2 Item Stacks List equal
+Checks if two lists contain the same items and total amounts, regardless of stack sizes.
+
+```
+boolean areItemStackListsEqual(List<ItemStack> list1, List<ItemStack> list2)
+```
+
+**Parameters**:
+* `list1` — first list of items
+* `list2` — second list of items
+
+**Returns**:
+* `true` if both lists are equivalent, `false` otherwise
