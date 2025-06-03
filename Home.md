@@ -9,7 +9,7 @@ To use it in your project simply call
 
 **Content**:
 1. [**Commands Utility**](https://github.com/C00kier/CookiersLib/wiki/Commands-Utility)
-1. Inventory Utility
+1. [**Inventory Utility**](https://github.com/C00kier/CookiersLib/wiki/Inventory-Utility)
 1. Item Creator
 1. Item Manager
 1. Custom Config
