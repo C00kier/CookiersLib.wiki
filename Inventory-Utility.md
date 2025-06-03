@@ -20,10 +20,10 @@ boolean hasEmptyInventorySlot(Player player)
 ```
 
 **Parameters**:
-* **player** — The player whose inventory is checked.
+* `player` — The player whose inventory is checked.
 
 **Returns**:
-* **true** if an empty slot exists, otherwise **false**.
+* `true` if an empty slot exists, otherwise `false`.
 
 ***
 
@@ -35,11 +35,11 @@ Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetIt
 ```
 
 **Parameters**:
-* **player** — The player to search in.
-* **targetItem** — The item to find.
+* `player` — The player to search in.
+* `targetItem` — The item to find.
 
 **Returns**:
-* An **Optional** containing the **slot index** if found, or **empty** if not found.
+* An `Optional` containing the `slot index` if found, or `empty` if not found.
 
 ***
 
@@ -51,8 +51,8 @@ void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
 ```
 
 **Parameters**:
-* **inventory** — The inventory to fill.
-* **itemStack** — The item to place in every slot.
+* `inventory` — The inventory to fill.
+* `itemStack` — The item to place in every slot.
 
 ***
 
@@ -64,8 +64,8 @@ void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
 ```
 
 **Parameters**:
-* **inventory** — The inventory to partially fill.
-* **itemStack** — The item to place in empty slots.
+* `inventory` — The inventory to partially fill.
+* `itemStack` — The item to place in empty slots.
 
 ***
 
@@ -77,12 +77,12 @@ boolean hasEnoughMaterialInInventory(Player player, Material material, int neede
 ```
 
 **Parameters**:
-* **player** — The player to check.
-* **material** — The material type.
-* **neededAmount** — The required amount.
+* `player` — The player to check.
+* `material` — The material type.
+* `neededAmount` — The required amount.
 
 **Returns**:
-* **true** if the player has at least the required amount, **false** otherwise.
+* `true` if the player has at least the required amount, `false` otherwise.
 
 ***
 
@@ -94,6 +94,6 @@ void removeMaterialFromInventory(Player player, Material material, int amountToR
 ```
 
 **Parameters**:
-* **player** — The player whose inventory to modify.
-* **material** — The material to remove.
-* **amountToRemove** — The total amount to remove.
+* `player` — The player whose inventory to modify.
+* `material` — The material to remove.
+* `amountToRemove` — The total amount to remove.
