@@ -6,7 +6,7 @@ Utility class for managing and modifying ItemStack objects in Bukkit/Spigot plug
 Applies the specified enchantments to the given item meta. Overwrites existing ones.
 
 ```
-void applyEnchantmentsToItemMeta(ItemMeta meta, Map<Enchantment, Integer> enchantmentsWithLevels)
+applyEnchantmentsToItemMeta(ItemMeta meta, Map<Enchantment, Integer> enchantmentsWithLevels)
 ```
 
 **Parameters**:
@@ -19,7 +19,7 @@ void applyEnchantmentsToItemMeta(ItemMeta meta, Map<Enchantment, Integer> enchan
 Applies enchantments directly to the item stack by modifying its meta.
 
 ```
-void applyEnchantmentsToItemStack(ItemStack itemStack, Map<Enchantment, Integer> enchantmentsWithLevels)
+applyEnchantmentsToItemStack(ItemStack itemStack, Map<Enchantment, Integer> enchantmentsWithLevels)
 ```
 
 **Parameters**:
@@ -32,7 +32,7 @@ void applyEnchantmentsToItemStack(ItemStack itemStack, Map<Enchantment, Integer>
 Stores custom metadata in the item meta using the Bukkit PersistentDataContainer.
 
 ```
-<T, Z> void addNamespacedKeyToItemMeta(JavaPlugin plugin, ItemMeta meta, String key, PersistentDataType<T, Z> dataType, Z value)
+addNamespacedKeyToItemMeta(JavaPlugin plugin, ItemMeta meta, String key, PersistentDataType<T, Z> dataType, Z value)
 ```
 
 **Parameters**:
@@ -48,7 +48,7 @@ Stores custom metadata in the item meta using the Bukkit PersistentDataContainer
 Applies a namespaced key directly to an item.
 
 ```
-<T, Z> void addNamespacedKeyToItemStack(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType, Z value)
+addNamespacedKeyToItemStack(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType, Z value)
 ```
 
 **Parameters**:
@@ -64,7 +64,7 @@ Applies a namespaced key directly to an item.
 Reads a namespaced value stored in an item.
 
 ```
-<T, Z> Z getNamespacedKeyValueFromItemStack(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType)
+getNamespacedKeyValueFromItemStack(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType)
 ```
 
 **Parameters**:
@@ -82,7 +82,7 @@ Reads a namespaced value stored in an item.
 Checks if an item has a specific value stored under a key.
 
 ```
-<T, Z> boolean doesItemStackContainValueForNamespacedKey(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType, Z expectedValue)
+doesItemStackContainValueForNamespacedKey(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> dataType, Z expectedValue)
 ```
 
 **Parameters**:
@@ -101,7 +101,7 @@ Checks if an item has a specific value stored under a key.
 Sets the visible name of the item.
 
 ```
-void setDisplayNameToItemStack(ItemStack itemStack, String displayName)
+setDisplayNameToItemStack(ItemStack itemStack, String displayName)
 ```
 
 **Parameters**:
@@ -114,7 +114,7 @@ void setDisplayNameToItemStack(ItemStack itemStack, String displayName)
 Sets the display name to an invisible placeholder.
 
 ```
-void setEmptyStringAsDisplayName(ItemStack itemStack)
+setEmptyStringAsDisplayName(ItemStack itemStack)
 ```
 
 **Parameters**:
@@ -126,7 +126,7 @@ void setEmptyStringAsDisplayName(ItemStack itemStack)
 Sets the item's lore.
 
 ```
-void setLoreToItemStack(ItemStack itemStack, List<String> lore)
+setLoreToItemStack(ItemStack itemStack, List<String> lore)
 ```
 
 **Parameters**:
@@ -139,7 +139,7 @@ void setLoreToItemStack(ItemStack itemStack, List<String> lore)
 Checks whether two items have exactly the same enchantments.
 
 ```
-boolean hasItemStacksSameEnchantments(ItemStack item1, ItemStack item2)
+hasItemStacksSameEnchantments(ItemStack item1, ItemStack item2)
 ```
 
 **Parameters**:
@@ -155,7 +155,7 @@ boolean hasItemStacksSameEnchantments(ItemStack item1, ItemStack item2)
 Checks if two lists contain the same items and total amounts, regardless of stack sizes.
 
 ```
-boolean areItemStackListsEqual(List<ItemStack> list1, List<ItemStack> list2)
+areItemStackListsEqual(List<ItemStack> list1, List<ItemStack> list2)
 ```
 
 **Parameters**:
