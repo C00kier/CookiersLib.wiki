@@ -1,0 +1,25 @@
+## Welcome to the CookiersLib wiki!
+
+It's bukkit library that makes bukkit coding easier!
+
+To use it in your project simply call
+`CookiersLib.getInstance()`
+ 
+***
+
+### Content:
+1. Commands Utility
+1. Inventory Utility
+1. Item Creator
+1. Item Manager
+1. Custom Config
+1. Position Utility
+1. Validation Utility
+1. World Utility
+1. Yaml Message Utility
+
+***
+
+Here you can get latest dependency:
+
+https://jitpack.io/#C00kier/CookiersLib
