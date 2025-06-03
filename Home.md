@@ -16,7 +16,7 @@ CookiersLib.getInstance()
 1. [**Custom Config**](https://github.com/C00kier/CookiersLib/wiki/Custom-Config)
 1. [**Position Utility**](https://github.com/C00kier/CookiersLib/wiki/Position-Utility)
 1. [**Validation Utility**](https://github.com/C00kier/CookiersLib/wiki/Validation-Utility)
-1. World Utility
+1. [**World Utility**](https://github.com/C00kier/CookiersLib/wiki/World-Utility)
 1. Yaml Message Utility
 
 ***
