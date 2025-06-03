@@ -122,7 +122,7 @@ void setEmptyStringAsDisplayName(ItemStack itemStack)
 
 ***
 
-### SetLoreToItemStack
+### Set Lore To Item Stack
 Sets the item's lore.
 
 ```
