@@ -5,7 +5,7 @@ This class depends on ItemManager for applying enchantments and handling persist
 
 ***
 
-### createCustomItem()
+### Create custom item
 Creates a customized ItemStack with optional display name, amount, lore, enchantments, persistent data, and custom model data.
 
 `<T, Z> ItemStack createCustomItem(...)`
