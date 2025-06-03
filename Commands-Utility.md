@@ -2,7 +2,7 @@ CommandsUtility is a utility class designed to simplify the registration of comm
 
 ***
 
-### registerCommandWithTabCompleter()
+### Register command with Tab Completer
 Registers a command (declared in plugin.yml) with both a CommandExecutor and a TabCompleter.
 
 ```
@@ -22,7 +22,7 @@ void registerCommandWithTabCompleter(JavaPlugin plugin, String commandName, Comm
 
 ***
 
-### registerCommandWithoutTabCompleter()
+### Register command without Tab Completer
 Registers a command (declared in plugin.yml) with only a CommandExecutor.
 
 ```
@@ -41,7 +41,7 @@ void registerCommandWithoutTabCompleter(JavaPlugin plugin, String commandName, C
 
 ***
 
-### registerDynamicCommand()
+### Register command dynamically
 Registers a command dynamically at runtime without requiring a plugin.yml entry. Supports permission checks and optional tab completion.
 
 ```
