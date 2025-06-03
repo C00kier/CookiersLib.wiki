@@ -7,7 +7,7 @@ To use it in your project simply call
  
 ***
 
-### Content:
+**Content**:
 1. [**Commands Utility**](https://github.com/C00kier/CookiersLib/wiki/Commands-Utility)
 1. Inventory Utility
 1. Item Creator
