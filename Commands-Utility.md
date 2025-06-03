@@ -1,5 +1,3 @@
-## Commands Utility
-
 CommandsUtility is a utility class designed to simplify the registration of commands in a Bukkit/Spigot plugin. It supports registering commands declared in plugin.yml as well as dynamic commands registered at runtime via reflection, including permission handling and tab completion.
 
 ***
