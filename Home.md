@@ -22,4 +22,4 @@ To use it in your project simply call
 
 Here you can get latest dependency:
 
-https://jitpack.io/#C00kier/CookiersLib
+[![](https://jitpack.io/v/C00kier/CookiersLib.svg)](https://jitpack.io/#C00kier/CookiersLib)
