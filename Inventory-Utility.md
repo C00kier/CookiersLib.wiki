@@ -12,7 +12,7 @@ This class offers several helpful methods including:
 
 ***
 
-### hasEmptyInventorySlot()
+### Has empty inventory slot
 Checks if the player has at least one empty slot in their inventory.
 
 ```
@@ -27,7 +27,7 @@ boolean hasEmptyInventorySlot(Player player)
 
 ***
 
-### getSlotIndexBasedOnItemStack()
+### Get index of slot for specified item
 Searches the player's inventory for the first occurrence of the specified item.
 
 ```
@@ -43,7 +43,7 @@ Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetIt
 
 ***
 
-### populateInventoryWithItemStack()
+### Populate all inventory slots with item
 Fills every slot of the provided inventory with the given item, overwriting existing contents.
 
 ```
@@ -56,7 +56,7 @@ void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
 
 ***
 
-### populateEmptySpacesWithItemStack()
+### Populate empty inventory slots with item
 Fills only the empty slots of the inventory with the specified item, leaving occupied slots unchanged.
 
 ```
@@ -69,7 +69,7 @@ void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
 
 ***
 
-### hasEnoughMaterialInInventory()
+### Check if has specified amount of material
 Checks if the player has at least the specified amount of a material in their inventory.
 
 ```
@@ -86,7 +86,7 @@ boolean hasEnoughMaterialInInventory(Player player, Material material, int neede
 
 ***
 
-### removeMaterialFromInventory()
+### Remove specified material amount from inventory
 Removes the specified amount of the material from the player’s inventory, spanning multiple stacks if necessary.
 
 ```
