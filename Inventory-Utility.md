@@ -15,7 +15,9 @@ This class offers several helpful methods including:
 ### hasEmptyInventorySlot()
 Checks if the player has at least one empty slot in their inventory.
 
-`boolean hasEmptyInventorySlot(Player player)`
+```
+boolean hasEmptyInventorySlot(Player player)
+```
 
 **Parameters**:
 * **player** — The player whose inventory is checked.
@@ -28,7 +30,9 @@ Checks if the player has at least one empty slot in their inventory.
 ### getSlotIndexBasedOnItemStack()
 Searches the player's inventory for the first occurrence of the specified item.
 
-`Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetItem)`
+```
+Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetItem)
+```
 
 **Parameters**:
 * **player** — The player to search in.
@@ -42,7 +46,9 @@ Searches the player's inventory for the first occurrence of the specified item.
 ### populateInventoryWithItemStack()
 Fills every slot of the provided inventory with the given item, overwriting existing contents.
 
-`void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)`
+```
+void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
+```
 
 **Parameters**:
 * **inventory** — The inventory to fill.
@@ -53,7 +59,9 @@ Fills every slot of the provided inventory with the given item, overwriting exis
 ### populateEmptySpacesWithItemStack()
 Fills only the empty slots of the inventory with the specified item, leaving occupied slots unchanged.
 
-`void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)`
+```
+void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
+```
 
 **Parameters**:
 * **inventory** — The inventory to partially fill.
@@ -64,7 +72,9 @@ Fills only the empty slots of the inventory with the specified item, leaving occ
 ### hasEnoughMaterialInInventory()
 Checks if the player has at least the specified amount of a material in their inventory.
 
-`boolean hasEnoughMaterialInInventory(Player player, Material material, int neededAmount)`
+```
+boolean hasEnoughMaterialInInventory(Player player, Material material, int neededAmount)
+```
 
 **Parameters**:
 * **player** — The player to check.
@@ -79,7 +89,9 @@ Checks if the player has at least the specified amount of a material in their in
 ### removeMaterialFromInventory()
 Removes the specified amount of the material from the player’s inventory, spanning multiple stacks if necessary.
 
-`void removeMaterialFromInventory(Player player, Material material, int amountToRemove)`
+```
+void removeMaterialFromInventory(Player player, Material material, int amountToRemove)
+```
 
 **Parameters**:
 * **player** — The player whose inventory to modify.
