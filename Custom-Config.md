@@ -23,7 +23,7 @@ Loads the YAML file from the plugin's data folder.
 If the file does not exist, it copies the default version from the plugin JAR.
 
 ```
-void loadConfig()
+loadConfig()
 ```
 
 ***
@@ -32,7 +32,7 @@ void loadConfig()
 Gets the loaded configuration object.
 
 ```
-FileConfiguration getConfig()
+getConfig()
 ```
 
 **Returns**:
@@ -45,5 +45,5 @@ Saves the current configuration to disk.
 Logs an error if saving fails.
 
 ```
-void saveConfig()
+saveConfig()
 ```
