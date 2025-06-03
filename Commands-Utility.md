@@ -9,14 +9,14 @@ Registers a command (declared in plugin.yml) with both a CommandExecutor and a T
 
 **Parameters**:
 
-* plugin - The plugin instance.
-* commandName - The command name as specified in plugin.yml.
-* executor - The command logic.
-* tabCompleter - The tab completion logic.
+* **plugin** - The plugin instance.
+* **commandName** - The command name as specified in plugin.yml.
+* **executor** - The command logic.
+* **tabCompleter** - The tab completion logic.
 
 **Throws**:
 
-* NullPointerException if the command is not found in plugin.yml.
+* **NullPointerException** if the command is not found in plugin.yml.
 
 ***
 
@@ -27,13 +27,13 @@ Registers a command (declared in plugin.yml) with only a CommandExecutor.
 
 **Parameters**:
 
-* plugin - The plugin instance.
-* commandName - The command name as specified in plugin.yml.
-* executor - The command logic.
+* **plugin** - The plugin instance.
+* **commandName** - The command name as specified in plugin.yml.
+* **executor** - The command logic.
 
 **Throws**:
 
-* NullPointerException if the command is not found in plugin.yml.
+* **NullPointerException** if the command is not found in plugin.yml.
 
 ***
 
@@ -44,11 +44,11 @@ Registers a command dynamically at runtime without requiring a plugin.yml entry.
 
 **Parameters**:
 
-* commandName - Name of the command.
-* executor - Command execution logic.
-* tabCompleter - Tab completion logic (optional).
-* permissions - List of permissions required to use the command. If null or empty, no permission is required.
-* plugin - Plugin instance registering the command.
+* **commandName** - Name of the command.
+* **executor** - Command execution logic.
+* **tabCompleter** - Tab completion logic (optional).
+* **permissions** - List of permissions required to use the command. If null or empty, no permission is required.
+* **plugin** - Plugin instance registering the command.
 
 **Details**:
 
