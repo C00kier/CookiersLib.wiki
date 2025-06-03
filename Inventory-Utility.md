@@ -16,7 +16,7 @@ This class offers several helpful methods including:
 Checks if the player has at least one empty slot in their inventory.
 
 ```
-boolean hasEmptyInventorySlot(Player player)
+hasEmptyInventorySlot(Player player)
 ```
 
 **Parameters**:
@@ -31,7 +31,7 @@ boolean hasEmptyInventorySlot(Player player)
 Searches the player's inventory for the first occurrence of the specified item.
 
 ```
-Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetItem)
+getSlotIndexBasedOnItemStack(Player player, ItemStack targetItem)
 ```
 
 **Parameters**:
@@ -47,7 +47,7 @@ Optional<Integer> getSlotIndexBasedOnItemStack(Player player, ItemStack targetIt
 Fills every slot of the provided inventory with the given item, overwriting existing contents.
 
 ```
-void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
+populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
 ```
 
 **Parameters**:
@@ -60,7 +60,7 @@ void populateInventoryWithItemStack(Inventory inventory, ItemStack itemStack)
 Fills only the empty slots of the inventory with the specified item, leaving occupied slots unchanged.
 
 ```
-void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
+populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
 ```
 
 **Parameters**:
@@ -73,7 +73,7 @@ void populateEmptySpacesWithItemStack(Inventory inventory, ItemStack itemStack)
 Checks if the player has at least the specified amount of a material in their inventory.
 
 ```
-boolean hasEnoughMaterialInInventory(Player player, Material material, int neededAmount)
+hasEnoughMaterialInInventory(Player player, Material material, int neededAmount)
 ```
 
 **Parameters**:
@@ -90,7 +90,7 @@ boolean hasEnoughMaterialInInventory(Player player, Material material, int neede
 Removes the specified amount of the material from the player’s inventory, spanning multiple stacks if necessary.
 
 ```
-void removeMaterialFromInventory(Player player, Material material, int amountToRemove)
+removeMaterialFromInventory(Player player, Material material, int amountToRemove)
 ```
 
 **Parameters**:
