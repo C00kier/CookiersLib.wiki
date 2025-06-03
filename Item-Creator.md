@@ -40,3 +40,4 @@ ItemStack customSword = CookiersLib.getInstance().getItemCreator().createCustomI
     PersistentDataType.INTEGER,
     100,
     myPluginInstance);
+```
