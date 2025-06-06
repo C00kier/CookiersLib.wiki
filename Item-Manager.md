@@ -97,6 +97,24 @@ doesItemStackContainValueForNamespacedKey(JavaPlugin plugin, ItemStack itemStack
 
 ***
 
+### Check if Item Stack has specific Persistent Data for given namespaced key
+Checks whether an ItemStack contains a persistent data value for the given key and data type, namespaced under the plugin.
+
+```
+hasNamespacedKey(JavaPlugin plugin, ItemStack itemStack, String key, PersistentDataType<T, Z> type)
+```
+
+**Parameters**:
+* `plugin` — your plugin instance, used for namespacing the key
+* `itemStack` — the item to check
+* `key` — the key to look for, under the plugin's namespace
+* `type` — the expected persistent data type (e.g., PersistentDataType.STRING)
+
+**Returns**:
+* `true` if the item has the specified persistent key with the correct type, `false` otherwise
+
+***
+
 ### Set display name to Item Stack
 Sets the visible name of the item.
 
